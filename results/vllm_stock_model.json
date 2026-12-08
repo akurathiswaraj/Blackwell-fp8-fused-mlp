@@ -1,0 +1,51 @@
+{
+  "model": "RedHatAI/Meta-Llama-3.1-70B-Instruct-FP8",
+  "revision": "62a997cc3bed10bb22fe55f7da0a03dcb13230ca",
+  "torch": "2.13.0+cu129",
+  "vllm": "0.32.0",
+  "mode": "stock eager offline generation including prefill",
+  "input_tokens": 128,
+  "output_tokens": 32,
+  "results": [
+    {
+      "batch": 1,
+      "wall_seconds": [
+        3.659265137000034,
+        3.628773831999979,
+        3.614244724999935
+      ],
+      "median_wall_seconds": 3.628773831999979,
+      "output_tokens_per_second": 8.81840574295681
+    },
+    {
+      "batch": 4,
+      "wall_seconds": [
+        3.7678526429999692,
+        3.750872684000001,
+        3.5981458610000345
+      ],
+      "median_wall_seconds": 3.750872684000001,
+      "output_tokens_per_second": 34.12539181775117
+    },
+    {
+      "batch": 16,
+      "wall_seconds": [
+        3.7528189230000635,
+        3.8156852299999855,
+        3.727683366000065
+      ],
+      "median_wall_seconds": 3.7528189230000635,
+      "output_tokens_per_second": 136.43077657226772
+    },
+    {
+      "batch": 64,
+      "wall_seconds": [
+        5.549834995000083,
+        5.495667681999976,
+        5.484679554999957
+      ],
+      "median_wall_seconds": 5.495667681999976,
+      "output_tokens_per_second": 372.6571762531854
+    }
+  ]
+}

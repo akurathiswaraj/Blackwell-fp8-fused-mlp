@@ -212,7 +212,13 @@ def validate_required_files():
 
         "README.md",
         "DESIGN.md",
-        "RESUME.md",
+        "VLLM_BENCHMARK.md",
+        "benchmark_vllm_fp8_postop.py",
+        "benchmark_vllm_model.py",
+        "modal_vllm_smoke.py",
+        "results/vllm_mlp_sweep.json",
+        "results/vllm_full_model_ab_tpot.json",
+        "results/vllm_gsm8k_quality_512.json",
         "modal_b200.py",
     ]
 

@@ -3,6 +3,14 @@
 SM100-specific FP8 SwiGLU kernels for Llama 3.1 70B, implemented with
 CUDA, CUTLASS/CuTe, TMA, `tcgen05` tensor-core MMA, and TMEM.
 
+## Full-model vLLM integration
+
+On one B200, the custom MLP reduced median time per output token by
+**24.7–30.6%** across batch sizes 1, 4, 16, and 64 in an offline,
+same-engine eager A/B with the FP8 Llama 3.1 70B Instruct checkpoint.
+The workload used seeded synthetic prompts of 128 tokens and generated
+32 output tokens per request. See the [vLLM benchmark notes](VLLM_BENCHMARK.md).
+
 On an NVIDIA B200 with driver 610.57.04, the optimized
 shape-aware implementation reduced complete Llama 70B MLP decode latency by
 up to **38.4% (1.623x)** against a cuBLASLt/PyTorch baseline. It won

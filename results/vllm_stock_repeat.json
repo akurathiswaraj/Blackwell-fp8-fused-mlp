@@ -1,0 +1,31 @@
+{
+  "model": "RedHatAI/Meta-Llama-3.1-70B-Instruct-FP8",
+  "revision": "62a997cc3bed10bb22fe55f7da0a03dcb13230ca",
+  "torch": "2.13.0+cu129",
+  "vllm": "0.32.0",
+  "mode": "untimed stock-vs-stock first-divergence control",
+  "input_tokens": 128,
+  "output_tokens": 32,
+  "results": [
+    {
+      "batch": 1,
+      "identical_greedy_sequences": 1,
+      "first_divergences": []
+    },
+    {
+      "batch": 4,
+      "identical_greedy_sequences": 4,
+      "first_divergences": []
+    },
+    {
+      "batch": 16,
+      "identical_greedy_sequences": 16,
+      "first_divergences": []
+    },
+    {
+      "batch": 64,
+      "identical_greedy_sequences": 64,
+      "first_divergences": []
+    }
+  ]
+}

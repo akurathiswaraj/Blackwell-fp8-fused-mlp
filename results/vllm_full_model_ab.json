@@ -1,0 +1,95 @@
+{
+  "model": "RedHatAI/Meta-Llama-3.1-70B-Instruct-FP8",
+  "revision": "62a997cc3bed10bb22fe55f7da0a03dcb13230ca",
+  "torch": "2.13.0+cu129",
+  "vllm": "0.32.0",
+  "mode": "same-engine stock/custom eager A/B including prefill",
+  "input_tokens": 128,
+  "output_tokens": 32,
+  "results": [
+    {
+      "batch": 1,
+      "wall_seconds": {
+        "stock": [
+          4.213997644999949,
+          4.217258173999994,
+          4.222647897000115
+        ],
+        "custom": [
+          3.2153149389999953,
+          3.2220078519999333,
+          3.250364725000054
+        ]
+      },
+      "output_tokens_per_second": {
+        "stock": 7.587868392142702,
+        "custom": 9.931695225428228
+      },
+      "custom_mlp_calls_including_warmup": 9920,
+      "identical_greedy_sequences": 1
+    },
+    {
+      "batch": 4,
+      "wall_seconds": {
+        "stock": [
+          4.464551799999981,
+          4.4427732990000095,
+          4.4415073120001125
+        ],
+        "custom": [
+          3.4846908890001487,
+          3.458071746999849,
+          3.457803242999944
+        ]
+      },
+      "output_tokens_per_second": {
+        "stock": 28.81083309580765,
+        "custom": 37.014847974467315
+      },
+      "custom_mlp_calls_including_warmup": 9920,
+      "identical_greedy_sequences": 2
+    },
+    {
+      "batch": 16,
+      "wall_seconds": {
+        "stock": [
+          3.339061331000039,
+          3.3467352239999855,
+          3.3241411300000436
+        ],
+        "custom": [
+          2.4369840770000337,
+          2.425914376000037,
+          2.424785214999929
+        ]
+      },
+      "output_tokens_per_second": {
+        "stock": 153.336506654299,
+        "custom": 211.05443995274473
+      },
+      "custom_mlp_calls_including_warmup": 9920,
+      "identical_greedy_sequences": 10
+    },
+    {
+      "batch": 64,
+      "wall_seconds": {
+        "stock": [
+          4.367492501000015,
+          4.336588582000104,
+          4.366626647999965
+        ],
+        "custom": [
+          3.4623711519998324,
+          3.4523110069999348,
+          3.443401920000042
+        ]
+      },
+      "output_tokens_per_second": {
+        "stock": 469.01193188523234,
+        "custom": 593.2258118829556
+      },
+      "custom_mlp_calls_including_warmup": 9920,
+      "identical_greedy_sequences": 28
+    }
+  ]
+}
